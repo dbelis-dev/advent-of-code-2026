@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "advent-of-code-2026"
+version = "0.1.0"
+description = "Solutions for Advent of Code 2026"
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.2.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
